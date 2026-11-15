@@ -12,6 +12,6 @@ The source includes a publication-specific integrity check. Earlier seals and lo
 
 ## Reviewed visual edition — 15 November 2026
 
-The owner approved synchronization of the [reviewed visual edition](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/pull/42). Nine selected ImageGen concepts were corrected and integrated, with optimized WebP reading copies and full-size PNG links. Eleven unsupported originals remain excluded. The original21 visual assets and three recorded GIFs retain their bytes.
+The owner approved synchronization of the [reviewed visual edition](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/pull/42). Nine selected ImageGen concepts were corrected and integrated, with optimized WebP reading copies and full-size PNG links. Eleven unsupported originals remain excluded. All 21 original visual assets, including the three recorded GIFs, retain their bytes.
 
 The [visual review](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/Editorial-Review) explains the changes. [Source revision](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/tree/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/wiki) and [release receipt](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/Editorial-Release.json) retain provenance and the approval scope. Scientific parameter and mission acceptance keep their recorded status.

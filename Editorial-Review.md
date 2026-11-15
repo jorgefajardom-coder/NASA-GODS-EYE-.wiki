@@ -36,7 +36,7 @@ This edition develops the supplied ImageGen collection into a pedagogical visual
 
 ## Review and synchronization
 
-The source package requests a PR, owner review and visual checks before updating the separate Wiki repository. This edition is prepared for that review. Its comparison preserves the measured/model-derived figures, references, formulas and recorded analytical case.
+The source package requests a PR, owner review and visual checks before updating the separate Wiki repository. The owner approved this edition for native Wiki publication on 15 November 2026. The source manifest records the prepared cut; the [release receipt](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/Editorial-Release.json) records the deployment approval. Its comparison preserves the measured/model-derived figures, references, formulas and recorded analytical case.
 
 The [edition manifest](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/wiki/audit/editorial-20261115/manifest.json) records selection and exclusion for all 20 inputs. The original package guidance is retained as [sealed instructions](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/wiki/audit/editorial-20261115/PROMPT_FOR_CODEX.md.sealed) and [sealed usage matrix](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/wiki/audit/editorial-20261115/ASSET_USAGE_MATRIX.md.sealed). These are provenance documents; article conclusions follow their scientific sources.
 
