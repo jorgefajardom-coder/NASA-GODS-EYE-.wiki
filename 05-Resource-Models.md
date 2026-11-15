@@ -16,7 +16,7 @@ h=\sqrt{(x_1-x_0)^2+(y_1-y_0)^2},\qquad
 L=\sqrt{h^2+\Delta z^2}.
 $$
 
-Here $h$ is horizontal distance and $L$ is three-dimensional segment length. For a ground segment with $h>0$, signed inclination is $\theta=\operatorname{atan2}(\Delta z,h)$ and absolute grade is $q=|\Delta z|/h$. Grade is dimensionless; an angle in degrees is a different quantity.
+Here $h$ is horizontal distance and $L$ is three-dimensional segment length. For a ground segment with $h>0$, signed inclination is $\theta=atan2(\Delta z,h)$ and absolute grade is $q=|\Delta z|/h$. Grade is dimensionless; an angle in degrees is a different quantity.
 
 Power is expressed in W and time in s. Dividing joules by 3,600 gives Wh. Human energy is estimated metabolic expenditure; robot energy is estimated electrical consumption. Their common unit supports ledger arithmetic, but it does not make the two energy stores interchangeable. All models use the reference Mars gravity $g_M=3.71$ m/s² from [JPL's physical-parameter table, Mars row](https://ssd.jpl.nasa.gov/planets/phys_par.html).
 
