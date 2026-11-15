@@ -4,9 +4,9 @@ Exploring a scientifically promising place requires a sequence of decisions. The
 
 Mars God's Eye studies that sequence using public Martian terrain, heterogeneous agents and explicit mission constraints. Its central question is: under a declared terrain and resource model, when does additional reconnaissance improve the decisions available to an exploration team?
 
-![An unbranded astronaut, rover and aerial scout illustrate complementary observation roles in a conceptual Martian landscape.](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/cooperative-exploration.png)
+![A conceptual astronaut, rover and scout illustrate complementary observation, inspection and proposed sampling roles.](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/imagegen-20261115/01-cooperative-exploration-reviewed.webp)
 
-Figure H.1. Complementary exploration roles. This AI-generated illustration introduces the idea of cooperation. Its landscape, vehicles and highlighted locations are conceptual artwork. The measured terrain products and the project's experimental coordinates are introduced in Chapter 3.
+Figure H.1. Complementary roles in a conceptual exploration program. The generic landscape and work areas illustrate how a local view, inspection and proposed sampling activity can contribute to a mission question. [Full-size PNG](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/imagegen-20261115/01-cooperative-exploration-reviewed.png).
 
 ## A first reading
 
@@ -59,8 +59,10 @@ This is the complete English documentation draft prepared for scientific audit o
 - [Parameters, scenarios and decisions](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/Parameters-and-Decisions).
 - [Bibliography and source policy](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/Bibliography).
 - [Reproduction and figure provenance](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/Reproducibility).
-- [Publication integrity audit](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/wiki/audit/publication-report.json) and [original local editorial/asset audit](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/wiki/audit/report.json).
+- [Publication integrity audit](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/wiki/audit/publication-report.json) and [original local editorial/asset audit](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/wiki/audit/report.json).
 
-The [required AI-use declaration](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/AI_USAGE.md) describes assistance used for the documentation and media. Generated illustrations, plots and every GIF frame carry a visible `AI-generated` mark. Existing scientific references retain their authorship and licences.
+The [required AI-use declaration](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/AI_USAGE.md) describes assistance used for the documentation and media. Generated illustrations, plots and every GIF frame carry a visible `AI-generated` mark. Existing scientific references retain their authorship and licences.
 
-Publication record: [source revision](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/tree/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/wiki) · [documentation review](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/pull/40) · [publication details](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/Publication).
+[Visual edition: selection and review](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/Editorial-Review).
+
+[Visual edition review](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/pull/42) · [Source revision](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/tree/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/wiki).

@@ -27,11 +27,11 @@ This catalogue is a reading guide to the existing registries. The linked configu
 | Drone horizontal / vertical speed | 2 / 1 m/s | Selected kinematic limits. |
 | Drone climb efficiency | 0.5 | Assumption in the additional positive-climb term. |
 
-The [complete proposed registry](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/config/science_profiles.proposed.json) contains additional map-related bounds, footprints and coefficient-specific sensitivity records. [Chapter 5](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/05-Resource-Models) explains how the quantities enter the equations. A sensitivity range expresses an experimental choice unless its record identifies a measured statistical basis.
+The [complete proposed registry](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/config/science_profiles.proposed.json) contains additional map-related bounds, footprints and coefficient-specific sensitivity records. [Chapter 5](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/05-Resource-Models) explains how the quantities enter the equations. A sensitivity range expresses an experimental choice unless its record identifies a measured statistical basis.
 
 ## The approved compact scenario
 
-The owner approved JZ-P01 through JZ-P07 for an experimental scenario on 14 November 2026. The [approval receipt](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/science_approvals/jezero_scenario_20261114.json) binds the proposal hash and the approved values. The following selection provides an accessible summary.
+The owner approved JZ-P01 through JZ-P07 for an experimental scenario on 14 November 2026. The [approval receipt](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/science_approvals/jezero_scenario_20261114.json) binds the proposal hash and the approved values. The following selection provides an accessible summary.
 
 | Element | Approved experimental value |
 |---|---|
@@ -49,11 +49,11 @@ The receipt's scope is scenario values. It records profile, cost-agreement and e
 
 ## Later proposals and local cases
 
-The [campaign proposal](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/agent_campaign_proposal.md) separates robotic reconnaissance, human EVA and individual drone flights. Its larger regional allocations remain proposals. The Bunsen row, for example, allocates 35 min, 225 metabolic Wh and 45 L to the human program; the rover program has a separate 6 h 30 min and 800 electrical Wh allocation. These are workload-based experiment inputs.
+The [campaign proposal](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/agent_campaign_proposal.md) separates robotic reconnaissance, human EVA and individual drone flights. Its larger regional allocations remain proposals. The Bunsen row, for example, allocates 35 min, 225 metabolic Wh and 45 L to the human program; the rover program has a separate 6 h 30 min and 800 electrical Wh allocation. These are workload-based experiment inputs.
 
 The local analytical run `local-cost-eva-bunsen-20261115-02` uses that human allocation, A = (−226, −218) m and B = (−238, −82) m. Its initial domain is 512 m; a later paired check establishes a sufficient 256 m active crop for two particular requests. [Chapter 8](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/08-Case-Studies) follows its time and resource record. This case has its own identity and does not replace the compact approved scenario.
 
-The documented-sample pilot introduces another distinction. Hurtado et al. report approximately 600 s for a complete documented sample in D-RATS experience. The project's 420 s light-work plus 180 s heavy-work split is an assumed decomposition of that total. The compact scenario's 120 s check-in and its earlier 180 s acquisition example remain identifiable choices. The [duration review](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/activity_duration_research.md) preserves that history.
+The documented-sample pilot introduces another distinction. Hurtado et al. report approximately 600 s for a complete documented sample in D-RATS experience. The project's 420 s light-work plus 180 s heavy-work split is an assumed decomposition of that total. The compact scenario's 120 s check-in and its earlier 180 s acquisition example remain identifiable choices. The [duration review](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/activity_duration_research.md) preserves that history.
 
 ## Map and uncertainty choices
 
@@ -61,7 +61,7 @@ CTX product sampling is 20 m; the delivered computational grid is 4 m. Resamplin
 
 The strict profile uncertainty threshold is 1 m. Research copies also test `max_sigma_m=3`, alongside the strict control. Prior sigma values are declared scenario inputs, not measured posterior error distributions. A proposed 0.25 m observation sigma in the local analytical sensor case belongs to its simulated observation model.
 
-Likewise, an absolute step bound between adjacent cell centres can restrict traversable grade when the cell spacing changes. Local terrain-profile variants investigate that interpretation separately. The [research decision record](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/science_decisions.md) and [hypotheses](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/research_hypotheses.md) retain the exact scope of those variants. The Wiki does not modify a planner parameter to improve a displayed outcome.
+Likewise, an absolute step bound between adjacent cell centres can restrict traversable grade when the cell spacing changes. Local terrain-profile variants investigate that interpretation separately. The [research decision record](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/science_decisions.md) and [hypotheses](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/research_hypotheses.md) retain the exact scope of those variants. The Wiki does not modify a planner parameter to improve a displayed outcome.
 
 ## Decisions that guide interpretation
 
@@ -73,7 +73,7 @@ Likewise, an absolute step bound between adjacent cell centres can restrict trav
 | Four-predicate success specification | Defines the required conjunction of primary work, return, traversal coverage and resource accounting. |
 | Local analytical verification proposal | Defines a reviewable model-consistency level and the additional records needed for integrated or physical claims. |
 
-The relevant records are the [scientific decisions](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/science_decisions.md), [estimated-terrain decision](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/decisions/2026-11-14-estimated-terrain-planning.md), [shared-cost decision](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/decisions/2026-11-14-shared-scientific-cost-api.md), [success contract](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/mission_success_contract.md) and [verification proposal](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/mission_simulated_verification.md).
+The relevant records are the [scientific decisions](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/science_decisions.md), [estimated-terrain decision](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/decisions/2026-11-14-estimated-terrain-planning.md), [shared-cost decision](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/decisions/2026-11-14-shared-scientific-cost-api.md), [success contract](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/mission_success_contract.md) and [verification proposal](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/mission_simulated_verification.md).
 
 For every proposed change, the useful audit question is the same: which source, assumption or observation motivates it, and which result would change if it were accepted? This question keeps the catalogue connected to the mission reasoning developed throughout the Wiki.
 

@@ -1,0 +1,37 @@
+{
+  "schema": "mge-wiki-editorial-release-1.0.0",
+  "recorded_at_utc": "2026-11-15T19:29:21.312755+00:00",
+  "release_date_local": "2026-11-15 America/Bogota",
+  "source_commit": "a9f5b321721959d915940d5654cea7b61a98ec4a",
+  "source_PR": "https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/pull/42",
+  "previous_native_commit": "acf3edddb25718dc5c234a4f836cc7b96b064a6b",
+  "owner_review": "explicitly approved for native Wiki synchronization in the current conversation",
+  "scope": "Nine corrected conceptual illustrations and documentation; scientific profiles, resource coefficients and execution acceptance unchanged",
+  "selected_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10
+  ],
+  "excluded_source_ids": [
+    8,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "original_media_retained": 21,
+  "original_GIFs_retained": 3,
+  "generated_with": "OpenAI Codex documentation tooling; supplied/edited image_gen assets retain visible watermarks"
+}

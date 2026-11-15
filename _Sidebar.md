@@ -13,3 +13,5 @@
 [Glossary](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/Glossary) · [Parameters](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/Parameters-and-Decisions)
 
 [Bibliography](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/Bibliography) · [Reproduction](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/Reproducibility)
+
+[Visual edition: selection and review](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/Editorial-Review).

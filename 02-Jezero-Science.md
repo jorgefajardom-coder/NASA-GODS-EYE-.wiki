@@ -6,9 +6,9 @@ A scientifically interesting place is one where observations can help distinguis
 
 This chapter explains why three sectors were prioritized in our scenario research: Bright Angel–Neretva Vallis, Hawksbill Gap–Hogwallow Flats and Bunsen Peak–Margin Unit. The selection emphasizes different questions and scales of context. The resulting mission proposals ask what information a reconnaissance or inspection action would need to provide before a subsequent activity becomes useful.
 
-![Conceptual evidence chain from orbital setting through outcrop context and instrument measurements to geological interpretation and mission questions.](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/jezero-evidence-chain.png)
+![Six conceptual panels distinguish regional context, orbital products, outcrop context, instrument measurement, interpretation and mission questions.](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/imagegen-20261115/03-jezero-evidence-chain-reviewed.webp)
 
-Figure 2. Evidence and interpretation across scales. The diagram is a teaching aid: it shows why a regional map, a local view and a compositional measurement answer different questions. The project uses published scientific results to motivate scenarios and public elevation products to support its terrain model.
+Figure 2. Evidence across scales. The illustrative panels separate geological context, the data product, a worksite, instrument measurements and interpretation. Registered products and site-specific findings are identified by the cited publications in this chapter. [Full-size PNG](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/imagegen-20261115/03-jezero-evidence-chain-reviewed.png).
 
 ## Read the landscape as a set of relationships
 
@@ -16,7 +16,7 @@ The geological map of Jezero and Nili Planum provides regional units and contact
 
 A useful sequence is to identify the setting, articulate a geological question, choose the observations that would address it and then select a mission window. This order makes map size a consequence of the question. A station can be sufficient for comparing neighboring surfaces, while a stratigraphic traverse may require several exposures distributed across a larger area. The appropriate extent also depends on what the available instruments can resolve.
 
-The [project survey](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/science_patch_survey.md) considered 17 sectors, including alternatives beyond Jezero. Its first three priorities provide a manageable range of questions for the present study. The priorities are research choices supported by the cited literature; they are not estimates of a probability of discovery.
+The [project survey](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/science_patch_survey.md) considered 17 sectors, including alternatives beyond Jezero. Its first three priorities provide a manageable range of questions for the present study. The priorities are research choices supported by the cited literature; they are not estimates of a probability of discovery.
 
 ## Bright Angel–Neretva Vallis: preserve context across contrasting targets
 
@@ -54,7 +54,7 @@ The three priorities can be summarized as complementary questions:
 
 These questions connect scientific selection to reconnaissance without prescribing a favorable outcome. The reconnaissance action earns its place when the information obtained can influence an admissible decision. Travel, observation and stationary work remain part of the same resource ledger.
 
-The team's [map request](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/science_patch_map_requests.md) provides search centers, desired windows and acceptance checks for Daniel's terrain preparation. Its centers are approximate query anchors associated with historical rover locations. Their numerical precision is not a claim that each center is the exact location of a rock core or a safe base. Registration, coverage and scientific representativeness are evaluated from the delivered products.
+The team's [map request](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/science_patch_map_requests.md) provides search centers, desired windows and acceptance checks for Daniel's terrain preparation. Its centers are approximate query anchors associated with historical rover locations. Their numerical precision is not a claim that each center is the exact location of a rock core or a safe base. Registration, coverage and scientific representativeness are evaluated from the delivered products.
 
 ## Sources and further reading
 
@@ -63,4 +63,4 @@ The team's [map request](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/b
 - Stack, K. M., et al. (2024). [Sedimentology and Stratigraphy of the Shenandoah Formation, Western Fan, Jezero Crater, Mars](https://doi.org/10.1029/2023JE008187). Journal of Geophysical Research: Planets, 129, e2023JE008187. See Section 6.2.5 and the stratigraphic figures.
 - Benison, K. C., et al. (2024). [Depositional and Diagenetic Sulfates of Hogwallow Flats and Yori Pass, Jezero Crater](https://doi.org/10.1029/2023JE008155). Original study of the sedimentary and alteration context.
 - Broz, A. (2024, 16 April). [Comet Geyser: Perseverance's 21st Rock Core](https://science.nasa.gov/blog/comet-geyser-perseverances-21st-rock-core/). NASA mission-team field account; used for the Bunsen workspace context. The page names Adrian Broz as the writer; its later update date is distinct from publication.
-- Project records: [sector survey](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/science_patch_survey.md), [map requests](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/science_patch_map_requests.md) and [Bibliography](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/Bibliography).
+- Project records: [sector survey](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/science_patch_survey.md), [map requests](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/science_patch_map_requests.md) and [Bibliography](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/Bibliography).

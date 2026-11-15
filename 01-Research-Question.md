@@ -8,9 +8,9 @@ The central research question is: under a declared terrain and resource model, w
 
 The question has two parts. One concerns information: which observations distinguish useful alternatives? The other concerns action: after paying for those observations, which routes and tasks remain feasible? Keeping both parts in the same explanation makes the contribution easier to assess. A highly detailed map has practical value when it changes a justified choice, improves a resource margin or establishes that a proposed action should be abandoned.
 
-![Conceptual loop connecting a scientific question, a terrain estimate, reconnaissance, mission decisions and evidence.](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/research-loop.png)
+![A six-stage conceptual cycle connects the scientific question, orbital prior, candidate itinerary, observation, decision and recorded result.](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/imagegen-20261115/02-research-loop-reviewed.webp)
 
-Figure 1. Scientific reasoning in the project. This conceptual diagram connects the question that motivates an excursion to the evidence needed to interpret its outcome. The arrows connect the conceptual dependencies used to reason about an excursion.
+Figure 1. Scientific reasoning through an excursion. The arrows follow the conceptual sequence from a question to a recorded result, which can motivate the next question. The artwork supplies an explanatory layout. [Full-size PNG](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/imagegen-20261115/02-research-loop-reviewed.png).
 
 ## From planetary science to a mission objective
 
@@ -58,5 +58,5 @@ These categories provide a constructive reading of the work. The approved compac
 ## Sources and further reading
 
 - Farley, K. A., et al. (2020). [Mars 2020 Mission Overview](https://doi.org/10.1007/s11214-020-00762-y). Space Science Reviews, 216, 142. Supports the mission-science objectives and scientific context.
-- Project research design: [benchmark protocol](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/science_benchmark.md), [scientific decisions](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/science_decisions.md) and [mission success criteria](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/32ab045d1665c0ee6d1a6fb0f808f6c2bf56f017/docs/mission_success_contract.md). These are the authoritative records for project-specific choices.
+- Project research design: [benchmark protocol](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/science_benchmark.md), [scientific decisions](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/science_decisions.md) and [mission success criteria](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/blob/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/mission_success_contract.md). These are the authoritative records for project-specific choices.
 - Continue with [Jezero as a scientific setting](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/02-Jezero-Science), or consult the [Bibliography](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/Bibliography) for the source catalogue.
