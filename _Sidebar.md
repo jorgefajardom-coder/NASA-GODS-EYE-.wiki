@@ -15,3 +15,5 @@
 [Bibliography](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/Bibliography) · [Reproduction](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/Reproducibility)
 
 [Visual edition: selection and review](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/Editorial-Review).
+
+[Paired fixed and adaptive planning study](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/10-Adaptive-Planning-Study).

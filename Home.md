@@ -66,3 +66,5 @@ The [required AI-use declaration](https://github.com/jorgefajardom-coder/NASA-GO
 [Visual edition: selection and review](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/Editorial-Review).
 
 [Visual edition review](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/pull/42) · [Source revision](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/tree/a9f5b321721959d915940d5654cea7b61a98ec4a/docs/wiki).
+
+[Paired fixed and adaptive planning study](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/10-Adaptive-Planning-Study).
