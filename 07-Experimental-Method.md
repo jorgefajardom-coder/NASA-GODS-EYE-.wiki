@@ -6,7 +6,7 @@ This chapter develops the experimental logic used to study scale, uncertainty an
 
 ![A shared initial world branches into public-prior and paid-reconnaissance strategies before comparison of geometry, eligibility and margins.](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/imagegen-20261115/09-experimental-design-reviewed.webp)
 
-Figure 7.1. Conceptual paired planning comparison. Both branches start with the same world and allocation. The comparison accounts for reconnaissance costs and examines route geometry, task eligibility and resource margins. [Full-size PNG](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/imagegen-20261115/09-experimental-design-reviewed.png).
+Figure 7.A. Conceptual paired planning comparison. Both branches start with the same world and allocation. The comparison accounts for reconnaissance costs and examines route geometry, task eligibility and resource margins. [Full-size PNG](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/imagegen-20261115/09-experimental-design-reviewed.png).
 
 ## Start with a question that can change a decision
 
@@ -50,7 +50,7 @@ The declared broad design requests 16 seeds per family and sector on the 512 and
 
 ![A sensitivity diagram shows how changing an assumption can move a resource margin across a decision boundary.](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/sensitivity.png)
 
-Figure 7.2. A calculated teaching sensitivity sweep using the existing scientific estimator. One-way distance changes at fixed 5% grade, with a 120 s check-in, a 180 s heavy-work acquisition interval and fixed reserves. All resource ratios must remain at or below one. The curve describes this constructed itinerary rather than a distribution inferred from the audit.
+Figure 7.B. A calculated teaching sensitivity sweep using the existing scientific estimator. One-way distance changes at fixed 5% grade, with a 120 s check-in, a 180 s heavy-work acquisition interval and fixed reserves. All resource ratios must remain at or below one. The curve describes this constructed itinerary rather than a distribution inferred from the audit.
 
 A one-parameter sensitivity test changes one coefficient while retaining the scenario. A joint stratified sweep varies several declared inputs to examine interactions. Both help locate fragile decisions. Neither design supplies the natural incidence of obstacles, scientific targets or hazards in the real region.
 
