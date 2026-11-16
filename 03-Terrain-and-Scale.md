@@ -12,7 +12,7 @@ Figure 3.A. Conceptual introduction to source sampling, computational representa
 
 ![Diagram distinguishing regional terrain context, a 20 m source grid, a 4 m computational grid and a local observation footprint.](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/terrain-scale.png)
 
-Figure 3. Terrain information across scales. The diagram illustrates the relationship between source sampling and computational representation. Subdividing a source interval produces additional locations at which an interpolated model can be evaluated; it does not create independent observations at those locations.
+Figure 3.B. Terrain information across scales. The diagram illustrates the relationship between source sampling and computational representation. Subdividing a source interval produces additional locations at which an interpolated model can be evaluated; it does not create independent observations at those locations.
 
 
 ## Products with different roles
