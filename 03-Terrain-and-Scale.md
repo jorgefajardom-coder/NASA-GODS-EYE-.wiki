@@ -43,7 +43,7 @@ These distinctions allow exploration to begin with orbital estimates. Under the 
 
 ![Animated teaching example showing a public prior, a local observation and the corresponding revision of a route.](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/prior-observation.gif)
 
-Figure 4. Conceptual information update. The animation shows a simulated observation entering a finite footprint and changing the decision-relevant map. Its purpose is to explain the causal sequence; it is not an instrument record or a reconstruction of unobserved Martian terrain.
+Figure 3.C. Conceptual information update. The animation shows a simulated observation entering a finite footprint and changing the decision-relevant map. Its purpose is to explain the causal sequence; it is not an instrument record or a reconstruction of unobserved Martian terrain.
 
 An uncertainty field must also be interpreted from its provenance. The compact scenario's initial sigma of 2.5 m is a declared modeling parameter. A configured 1 m acceptance threshold is a policy choice. Comparing them explains a particular model rejection, but neither number alone establishes the physical accuracy of the local terrain or pose.
 
@@ -71,7 +71,7 @@ The [recorded footprint analysis](https://github.com/jorgefajardom-coder/NASA-GO
 
 ![Comparison of the original 512 m domain with the unchanged mission geometry inside a southwest 256 m active window.](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/scale-crop.png)
 
-Figure 5. A smaller active window for the recorded case. Coordinates and heights stay fixed. The inset explains the relationship between the displayed mission geometry and the broader source domain; it does not imply that unseen alternatives are absent outside the crop.
+Figure 3.D. smaller active window for the recorded case. Coordinates and heights stay fixed. The inset explains the relationship between the displayed mission geometry and the broader source domain; it does not imply that unseen alternatives are absent outside the crop.
 
 The initial and post-observation requests were repeated on both domains. All four queries returned FEASIBLE, and each paired comparison produced identical outbound and directed-return geometry and identical time, energy and oxygen totals. The 256 m crop contained 4,096 cells instead of 16,384, a 75% reduction. These checks establish sufficiency for the two fixed requests. Other goals, perturbations or route alternatives require their own boundary checks.
 
