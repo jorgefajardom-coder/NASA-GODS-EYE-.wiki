@@ -37,7 +37,7 @@ The model adds climb expenditure only for positive height change. Downhill still
 
 ![Human and rover energy estimates for equal horizontal distances with positive and negative height changes.](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/directed-costs.png)
 
-Figure 5.1. A 100 m horizontal segment with a 5 m height difference has direction-dependent cost. These values are calculations from the proposed profile, rather than terrain measurements. Each agent has its own energy meaning and axis.
+Figure 5.A. 100 m horizontal segment with a 5 m height difference has direction-dependent cost. These values are calculations from the proposed profile, rather than terrain measurements. Each agent has its own energy meaning and axis.
 
 For the human, ascent takes 132.0053 s and 19.4529 metabolic Wh; the reversed descent takes the same modeled time and 15.3163 Wh. Their sum is 34.7692 Wh. Computing one direction and doubling it would give the wrong round-trip energy.
 
@@ -103,7 +103,7 @@ with an explicit activity identity and duration $\tau$. Human oxygen follows the
 
 ![Resource ledger separating spent work, the remaining candidate itinerary, directed return and retained reserve.](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/resource-ledger.png)
 
-Figure 5.2. Return belongs to the candidate's remaining cost; reserve is retained after that cost. Completed work appears once in the consumed prefix. The ledger follows the same rule independently for time, energy and applicable oxygen.
+Figure 5.B. Return belongs to the candidate's remaining cost; reserve is retained after that cost. Completed work appears once in the consumed prefix. The ledger follows the same rule independently for time, energy and applicable oxygen.
 
 The legacy planner projection replaces some activity and direction terms with simpler coefficients. D-COST-02 selects reuse of the scientific API as the implementation direction. A local exact-cost composition and the production transport have separately recorded evidence and review states. [Mission decisions](https://github.com/jorgefajardom-coder/NASA-GODS-EYE-/wiki/06-Mission-Decisions) explains how model identity and the current resource ledger enter route acceptance.
 
