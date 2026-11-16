@@ -26,7 +26,7 @@ A discovered task first enters the public mission record with an identity and su
 
 ![Four independent questions converge on a joint eligibility gate, with terminal outcomes to admit or defer optional work.](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/imagegen-20261115/07-task-precedence-reviewed.webp)
 
-Figure 6.1. Optional sampling eligibility requires all four conditions together: completed inspection, completed primary B work, compatible capability and sufficient resources for work, directed return and reserves. A failed gate defers the optional activity while the primary mission retains its own state. [Full-size PNG](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/imagegen-20261115/07-task-precedence-reviewed.png).
+Figure 6.A. Optional sampling eligibility requires all four conditions together: completed inspection, completed primary B work, compatible capability and sufficient resources for work, directed return and reserves. A failed gate defers the optional activity while the primary mission retains its own state. [Full-size PNG](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/imagegen-20261115/07-task-precedence-reviewed.png).
 
 The rover may receive an inspection before the human completes B. Human sampling requires completed B work and a completed predecessor inspection at the same location within the declared model tolerance. A cost activity called `inspect` can price B's light work without completing that optional predecessor. The distinction prevents an accounting label from being interpreted as scientific evidence.
 
@@ -60,7 +60,7 @@ An observation can confirm the previous expectation, reveal a local obstruction,
 
 ![Illustrative sequence showing a candidate corridor, a contradictory local observation, route invalidation and a new decision from the reached position.](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/mission-decisions.gif)
 
-Figure 6.2. Conceptual adaptation sequence. Observation changes the information state; authorization and resource checks determine the next action. A meaningful adaptation is assessed through changes in geometry, task eligibility or resource margins.
+Figure 6.B. Conceptual adaptation sequence. Observation changes the information state; authorization and resource checks determine the next action. A meaningful adaptation is assessed through changes in geometry, task eligibility or resource margins.
 
 When a route is invalidated, its identity and active path must be cleared. The execution handoff then needs observed stop or hold acknowledgement before movement is considered halted. Replanning uses the reached XYZ pose; silently shifting it to a convenient cell centre would change the experiment's state. The analytical studies preserve that state explicitly, while each production consumer requires its own recorded acceptance evidence.
 
