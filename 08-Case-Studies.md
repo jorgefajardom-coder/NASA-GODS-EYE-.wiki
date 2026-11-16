@@ -22,7 +22,7 @@ An unchanged case is equally valuable. `bunsen-512-unchanged-12` retained KEEP w
 
 ![A sequence shows an estimated candidate corridor, a restricted simulated observation, invalidation, and a revised action.](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/adaptation.gif)
 
-Figure 8.1. The recorded Bunsen analytical EVA developed in the next section, animated from its timestamped timeline. The labels distinguish its simulated local observation from the public terrain prior. This animation illustrates that particular EVA; the curated comparisons above retain their separate records and conditions.
+Figure 8.A. The recorded Bunsen analytical EVA developed in the next section, animated from its timestamped timeline. The labels distinguish its simulated local observation from the public terrain prior. This animation illustrates that particular EVA; the curated comparisons above retain their separate records and conditions.
 
 ## A complete local analytical EVA
 
@@ -32,7 +32,7 @@ The human begins at A = (−226, −218) m and has B = (−238, −82) m in loca
 
 ![The Bunsen analytical trajectory is shown in local ENU coordinates with A, B, the reached prefix and the observation footprint.](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/case-route.png)
 
-Figure 8.2. Recorded geometry from the local analytical EVA. The observation is a synthetic intervention associated with the initial corridor; the plotted coordinates are not an independently registered geological workspace.
+Figure 8.B. Recorded geometry from the local analytical EVA. The observation is a synthetic intervention associated with the initial corridor; the plotted coordinates are not an independently registered geological workspace.
 
 The hypothetical obstacle was deliberately placed ahead of the programmed inspection point. A separate process supplied the private synthetic world. The accepted observation exposed only a 12 m-radius footprint containing 29 computational grid centres. Its noiseless-height assumption and declared 0.25 m observation sigma belong to this analytical sensor model. The public prior originated from CTX terrain; a 4 m computational grid did not make those 29 samples independent 4 m orbital measurements.
 
@@ -46,7 +46,7 @@ After the observation, the active candidate was invalidated and a new request us
 
 ![Resource traces descend through wait, travel, inspection and service, while reserve lines remain separate.](https://raw.githubusercontent.com/wiki/jorgefajardom-coder/NASA-GODS-EYE-/assets/case-resources.png)
 
-Figure 8.3. Resource closure for the recorded analytical run. Horizontal reserve lines represent retained allocations, not extra consumable resources. The initial wait remains charged even where video presentation abbreviates it.
+Figure 8.C. Resource closure for the recorded analytical run. Horizontal reserve lines represent retained allocations, not extra consumable resources. The initial wait remains charged even where video presentation abbreviates it.
 
 The independent audit matched 38 cost contexts, checked both public map versions, found zero duplicate journal debits, and recovered the journal under the same run identifier. Margins above the separate reserves at return were 453.1145 s, 43.2805 Wh and 8.0815 L. The 600 s sampling alternative was not assigned: prior rover-inspection evidence was absent, and the candidate's work plus return failed all three applicable resource checks.
 
